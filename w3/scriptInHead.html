@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <script>
+      //innerHTML
+
+      function myFunction() {
+        document.getElementById("demo").innerHTML =
+          "<h1>Paragraph changed.</h1>";
+      }
+
+      //innerText
+
+      function myFunction2() {
+        document.getElementById("inndertext").innerText =
+          "inner text is changed";
+      }
+    </script>
+  </head>
+  <body>
+    <h2>Demo JavaScript in Head</h2>
+
+    <p id="demo">A Paragraph</p>
+    <button type="button" onclick="myFunction()">Try it</button>
+
+    <div id="inndertext">Hi inner text</div>
+    <button type="button" onclick="myFunction2()">
+      Try it to change inner text
+    </button>
+
+    <button type="button" onclick="document.write(5+6)">
+      Try it for document write
+    </button>
+    <button type="button" onclick="window.alert(5+5)">
+      Try it for document write
+    </button>
+  </body>
+</html>
